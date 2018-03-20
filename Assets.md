@@ -1,0 +1,1 @@
+### At this stage of the project, the current required assets will be a set of images to improve the interface and presentation of the game. Sounds are considered but not confirmed.
