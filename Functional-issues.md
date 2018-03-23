@@ -21,3 +21,7 @@
 5. No data stored about player such as Player Name.
 
 6. The ships are always placed in same position, every time the user plays the games, all the ships remain in their same spots.
+
+### List of resources not being used
+
+In the battleship.css file there are two part of code that are not being used that are #shotCounter and #box00. 
