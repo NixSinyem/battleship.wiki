@@ -22,6 +22,26 @@
 
 6. The ships are always placed in same position, every time the user plays the games, all the ships remain in their same spots.
 
-### List of resources not being used
+#### List of resources not being used
 
-In the battleship.css file there are two part of code that are not being used that are #shotCounter and #box00. 
+### In the battleship.css file there are two part of code that are not being used
+### Example
+
+#shotCounter {
+
+}
+
+#box00{
+
+}
+
+### Besides that,there are also description in the battleship.js that are not being used
+### Example
+
+// var response = prompt('Do you want to play battleship? Yes/No');
+
+// if (response.toLowerCase() === 'yes') {
+//     alert('Awesome! Let us begin!');
+// } else {  
+//     alert('Doh!  Maybe next time :( ');
+// }
