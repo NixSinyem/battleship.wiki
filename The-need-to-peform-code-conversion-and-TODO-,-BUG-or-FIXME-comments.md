@@ -1,12 +1,12 @@
 #### Identify the need to perform code conversion
 
-##At this rate the project code do not need to perform any code conversion.
+## At this rate the project code do not need to perform any code conversion.
 
 
 #### Identify TODO,BUG or FIXME comments
 
-###There are several TODO comments in the battleship.js file
-##Example
+### There are several TODO comments in the battleship.js file
+## Example
 1. // Method to shoot at a guessed position
 
 2. // Method to calculate whether a shot hits, and respond appropriately
