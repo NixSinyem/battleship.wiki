@@ -42,6 +42,4 @@
 
 // if (response.toLowerCase() === 'yes') {
     alert('Awesome! Let us begin!');
- } else {  
-//     alert('Doh!  Maybe next time :( ');
- }
+ } else {alert('Doh!  Maybe next time :( '); }
