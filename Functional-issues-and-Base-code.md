@@ -9,6 +9,7 @@
 
 
 ### What does not work the way it should
+
 1. After clicking OK on the popup screen after winning the game, no option to try again from the game screen itself, need to close it completely and get back to it.
 
 2.When player hits a cell that has already been hit, the number of shots still increases.
