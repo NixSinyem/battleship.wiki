@@ -1,4 +1,4 @@
-# Identify code documentation
+### Identify code documentation
 The project consists of three files, which are; HTML file, CSS file and Javascript file. There isn’t much code documentation in the HTML and CSS files as they are used as the games presentation and structure. 
 
 The code in the CSS file shows documentations of the type of colors used in the game as well as a style that wasn’t implemented in the game.
