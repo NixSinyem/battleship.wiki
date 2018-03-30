@@ -1,4 +1,4 @@
-### ### List of Functional issues
+### List of Functional issues
 
 ### What works the way it should.
 1. The game successfully displays an incremental number of shots and a decremented remaining ships.
