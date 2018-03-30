@@ -13,3 +13,6 @@
 6. All statements (except function, for, switch, if, while,try) must be followed by a semi-colon (;). [For js]
 
 7. On the same line as the return keyword, the return values must be stated. [for js]
+
+The screenshot below captures the coding standards determined by the team
+[[image/coding standards.PNG]]
