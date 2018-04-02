@@ -7,7 +7,7 @@
 ### 4.Wong Xiu Jie
 
 ## Project Title: BattleShip Game
-Battleship is a classic war-themed grid-based game where players try to guess the position of opposing players ships. The game was paper-based, dating back to World War I. Most people would be familiar with the game on plastic boards marketed by the Milton Bradley Company in 1967. In the modern era, the game has spawned many variations in different digital gaming platforms. 
+### Battleship is a classic war-themed grid-based game where players try to guess the position of opposing players ships. The game was paper-based, dating back to World War I. Most people would be familiar with the game on plastic boards marketed by the Milton Bradley Company in 1967. In the modern era, the game has spawned many variations in different digital gaming platforms. 
 
 ## The project was forked out by an existing repository where the game is produced by HTML, CSS and Javascript.
 ## Project Source: https://github.com/rickyeh/battleship
