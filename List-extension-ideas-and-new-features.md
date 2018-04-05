@@ -1,4 +1,4 @@
-# The current listing of extension ideas and new features may not be all the improvements that will be added to the game. As the project goes on, some new ideas may emerge while some ideas are not implemented at the end due to constraints. 
+The current listing of extension ideas and new features may not be all the improvements that will be added to the game. As the project goes on, some new ideas may emerge while some ideas are not implemented at the end due to constraints. 
 
 # 1.Adding sounds and music
 When the player plays the game, there is only visual output for each action taken by the player. Sounds for each of the player’s action or stage of the action as well as background music might be added to improve the gameplay experience.
@@ -17,3 +17,10 @@ The presentation of the game is simple, it has no special fonts or images to mak
 
 # 6.Add more game screens
 As mentioned in the code documentation, an unused function was kept in the base code that prompts the player to start the game. The actual game starts off straight away as it is the sole HTML file. The idea is to add more game screens like HTML files to show instructions, details about the project and type of gameplay they want.
+
+
+# 7.Game Timer
+To increase game complexity.
+
+# 8. Scoreboard
+
