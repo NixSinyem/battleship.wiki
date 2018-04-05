@@ -24,3 +24,5 @@ To increase game complexity.
 
 # 8. Scoreboard
 
+# 9. Visual Effects
+
