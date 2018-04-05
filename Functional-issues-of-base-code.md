@@ -23,8 +23,9 @@
 
 5. No data stored about player such as Player Name.
 
-6. The ships are always placed in same position, every time the user plays the games, all the ships remain in their same spots.
-  ## STATUS: Fix
+6. The ships are always placed in same position, every time the user plays the games, all the ships remain in their same 
+   spots.
+    ## STATUS: Fix
 
 ## List of resources not being used
 
