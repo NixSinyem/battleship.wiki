@@ -11,5 +11,13 @@ An audio control background music was added to the Index page and the Game page.
 
 A more capturing background, design and font edits.
 
+## Game timer
+
+A game timer to be included to increase level of complexity of the game.
+
+## Shot limit
+
+Another feature to increase complexity of game.
+
 
 
