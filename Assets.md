@@ -1,1 +1,15 @@
-### At this stage of the project, the current required assets will be a set of images to improve the interface and presentation of the game. Sounds are considered but not confirmed.
+## Game Screens
+
+Additional game screens were added such as Disclaimer, HowtoPlay together with the Index and Game page. This extension helps users to familiarize with the game rules and conditions.
+
+## Sounds
+
+An audio control background music was added to the Index page and the Game page. It has the options of increasing, decreasing, play and pause.
+
+ 
+## Presentation
+
+A more capturing background, design and font edits.
+
+
+
