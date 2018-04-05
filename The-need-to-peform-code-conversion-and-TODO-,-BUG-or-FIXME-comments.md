@@ -1,1 +1,4 @@
-At this rate the project code do not need to perform any code conversion.There are no TODO, BUG or FIXME comments in the base code as well.
+
+The TODO tasks have been mentioned and constantly updated on Trello.
+
+BUG and FIXME have been precised under functional issues of wiki.
