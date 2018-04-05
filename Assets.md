@@ -19,5 +19,12 @@ A game timer to be included to increase level of complexity of the game.
 
 Another feature to increase complexity of game.
 
+## Scoreboard
+
+A game's scoreboard is to be implemented.
+
+## Visual effects
+
+Instead of highlighting the cell from red, grey a better image is to be provided to enhance display. 
 
 
